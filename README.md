@@ -1,18 +1,5 @@
 # Ytube-Ai-Video-Maker
-Ytube Ai Video Maker
-در ادامه یک **README.md کامل، حرفه‌ای، Markdown-Styled** برات آماده کردم که:
-
-### ✔ مناسب GitHub
-
-### ✔ کاملاً خوانا و زیبا
-
-### ✔ با هدرهای رنگی، ایموجی، بخش‌بندی استاندارد
-
-### ✔ آماده انتشار
-
-**فقط کافی است همین متن را کپی و در فایل `README.md` ریپوی خودت قرار بدی.**
-
----
+Ytube Ai Video Maker---
 
 # 🎬 **YouTube Academy – AI Video Suite (Offline Version)**
 
