@@ -1,7 +1,7 @@
 # Ytube-Ai-Video-Maker
 Ytube Ai Video Maker---
 
-# 🎬 **YouTube Academy – AI Video Suite (Offline Version)**
+# 🎬 **YTube Academy – AI Video Suite (Offline Version)**
 
 ### 🧠 هوش مصنوعی ساخت ویدیو و انیمیشن – نسخه آفلاین و قابل نصب روی سیستم
 
@@ -65,7 +65,7 @@ Ytube Ai Video Maker---
 پس از Extract کردن فایل ZIP باید ساختار زیر وجود داشته باشد:
 
 ```
-YouTube-Academy-AI-VideoSuite/
+YTube-Academy-AI-VideoSuite/
  ├─ install.bat
  ├─ run_comfyui.bat  (پس از نصب ساخته می‌شود)
  ├─ prerequisites.txt
@@ -153,7 +153,7 @@ Workflow → Browse Templates
 
 # ⚠️ **قوانین لایسنس**
 
-این پکیج تحت **لایسنس انحصاری "YouTube Academy"** است.
+این پکیج تحت **لایسنس انحصاری "YTube Academy"** است.
 هرگونه انتشار، فروش یا استفاده بدون ذکر نام آکادمی ممکن است منجر به **استرایک محتوای شما** شود.
 
 ---
@@ -162,7 +162,7 @@ Workflow → Browse Templates
 
 * 🌐 **Telegram:** https://t.me/+UD5d28qEX045MWI0
 * 📧 **Email:** mrwilli2023@gmail.com
-* ▶️ **YouTube:** جستجو کنید: *YouTube Academy هوش مصنوعی*
+* ▶️ **YTube:** جستجو کنید: *YTube Academy هوش مصنوعی*
 
 ---
 
