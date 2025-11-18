@@ -86,16 +86,6 @@ YouTube-Academy-AI-VideoSuite/
 workflows
 ```
 
-و فایل‌های ورک‌فلو (JSON) را داخل آن قرار دهید.
-اسکریپت نصب این فایل‌ها را به مسیرهای ComfyUI کپی می‌کند:
-
-```
-ComfyUI/example_workflows/
-ComfyUI/user/default/workflows/
-```
-
-و در داخل پنل به عنوان تمپلیت نمایش داده می‌شود.
-
 ---
 
 # ⚙️ **آموزش نصب (اتوماتیک)**
